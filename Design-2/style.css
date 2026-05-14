@@ -1,0 +1,200 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(20, 19, 19);
+}
+nav{
+    color: antiquewhite;
+    font-size: 40px;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+
+nav h1{
+    position: relative;
+    display: inline-block;
+    padding-bottom: 28px;
+}
+
+nav h1::after{
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    width: 280px;
+    height: 24px;
+    transform: translateX(-50%);
+    background-image: url("./assests/Screenshot 2026-05-13 195122.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+.center{
+    height: 46%;
+    width: 100%;
+    display: flex;
+    background-color: rgb(20, 19, 19);
+    gap: 10px;
+}
+.part{
+    /* flex: 1; */
+    margin-left: 30px;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column; 
+    align-items: center;
+    border: 1px solid rgb(242, 195, 6);
+    background: linear-gradient(
+        180deg,
+        rgb(78, 62, 42),
+        rgb(32, 29, 25)
+    );
+    border-radius: 10px;
+}
+.part img{
+    max-width: 77%;
+    max-height: 100%;
+    object-fit: contain;
+    border-radius: 10px;
+}
+.part h3{
+    color: white;
+    margin-top: 10px;
+    font-size: 22px;
+    text-align: center;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.part h6{
+    color: rgb(238, 170, 10);
+    margin-top: 10px;
+    font-size: 22px;
+    text-align: center;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.bottam img{
+    max-width: 70%;
+    max-height: 70%;
+    object-fit: contain;
+    border-radius: 10px;
+}
+.bottam{
+    margin: 22px;
+    background: linear-gradient(
+        180deg,
+        rgb(78, 62, 42),
+        rgb(32, 29, 25)
+    );
+    border: 3px solid gold;
+    border-radius: 20px;
+}
+.bottam{
+    height: 60%;
+    width: 98%;
+    margin: 22px;
+    background: linear-gradient(
+        180deg,
+        rgb(78, 62, 42),
+        rgb(32, 29, 25)
+    );
+    border: 3px solid gold;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.b1 h2{
+    color: aliceblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.b1 button{
+    margin: 40px;
+    background: linear-gradient(
+        180deg,
+        rgb(78, 62, 42),
+        rgb(32, 29, 25)
+    );
+    height: 50px;
+    width: 95px;
+    color: blanchedalmond;
+    border: 2px solid gold;
+    border-radius: 20px;
+}
+
+footer{
+    width: 100%;
+    margin-top: 40px;
+    padding: 28px 42px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    color: antiquewhite;
+    border-top: 2px solid rgb(238, 170, 10);
+    background: linear-gradient(
+        180deg,
+        rgb(32, 29, 25),
+        rgb(14, 13, 13)
+    );
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer-brand{
+    max-width: 360px;
+}
+
+.footer-brand h2{
+    color: rgb(238, 170, 10);
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.footer-brand p,
+.footer-info p{
+    color: rgb(210, 198, 178);
+    line-height: 1.5;
+    font-size: 15px;
+}
+
+.footer-links{
+    display: flex;
+    gap: 22px;
+}
+
+.footer-links a{
+    color: antiquewhite;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover{
+    color: rgb(238, 170, 10);
+}
+
+.footer-info{
+    text-align: right;
+}
+
+@media (max-width: 768px){
+    footer{
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 26px 22px;
+    }
+
+    .footer-links{
+        flex-wrap: wrap;
+    }
+
+    .footer-info{
+        text-align: left;
+    }
+}
